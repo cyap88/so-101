@@ -1,0 +1,3 @@
+from robot_descriptions import so_arm101_mj_description
+
+print(so_arm101_mj_description.MJCF_PATH)
